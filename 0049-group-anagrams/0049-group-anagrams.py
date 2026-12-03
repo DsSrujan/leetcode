@@ -1,14 +1,13 @@
-class Solution(object):
-    def groupAnagrams(self, strs):
-        """
-        :type strs: List[str]
-        :rtype: List[List[str]]
-        """
-        d={}
-        for w in strs:
+class Solution:
+    def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
+        f={}
+        for w in strs :
             a="".join(sorted(w))
-            if a not in d:
-                d[a]=[w]
-            else:
-                d[a].append(w)
-        return d.values()
+            if a in f:
+                f[a].append(w)
+            else :
+                f[a]=[w]
+        return list(f.values())
+
+
+        
