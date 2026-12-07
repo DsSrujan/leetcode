@@ -13,6 +13,7 @@ leetcode questions
 | [0016-3sum-closest](https://github.com/DsSrujan/leetcode/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/DsSrujan/leetcode/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DsSrujan/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/DsSrujan/leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/DsSrujan/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/DsSrujan/leetcode/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/DsSrujan/leetcode/tree/master/0041-first-missing-positive) |
@@ -115,6 +116,7 @@ leetcode questions
 | [0018-4sum](https://github.com/DsSrujan/leetcode/tree/master/0018-4sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/DsSrujan/leetcode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/DsSrujan/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/DsSrujan/leetcode/tree/master/0027-remove-element) |
 | [0061-rotate-list](https://github.com/DsSrujan/leetcode/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/DsSrujan/leetcode/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/DsSrujan/leetcode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
