@@ -96,6 +96,7 @@ leetcode questions
 | [0189-rotate-array](https://github.com/DsSrujan/leetcode/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/DsSrujan/leetcode/tree/master/0224-basic-calculator) |
 | [0268-missing-number](https://github.com/DsSrujan/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/DsSrujan/leetcode/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/DsSrujan/leetcode/tree/master/0836-rectangle-overlap) |
 | [2409-count-days-spent-together](https://github.com/DsSrujan/leetcode/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/DsSrujan/leetcode/tree/master/3360-stone-removal-game) |
@@ -525,4 +526,8 @@ leetcode questions
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/DsSrujan/leetcode/tree/master/0014-longest-common-prefix) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/DsSrujan/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
