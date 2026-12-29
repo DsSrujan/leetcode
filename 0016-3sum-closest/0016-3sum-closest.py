@@ -1,28 +1,22 @@
 class Solution:
     def threeSumClosest(self, nums: List[int], target: int) -> int:
         nums.sort()
-        n = len(nums)
-        re = float('inf')
-        
-        for i in range(n - 2):
-            # Skip duplicate values for the first element
-            if i > 0 and nums[i] == nums[i - 1]:
-                continue
-                
-            l, r = i + 1, n - 1
-            while l < r:
-                t = nums[i] + nums[l] + nums[r]
-                
-                # Update closest sum if current sum is closer to target
-                if abs(t - target) < abs(re - target):
-                    re = t
-                
-                # Move pointers based on comparison with target
-                if t == target:
-                    return t
-                elif t < target:
-                    l += 1
+        result = nums[0] + nums[1] + nums[2]
+
+        for i in range(len(nums) - 2):
+            left, right = i + 1, len(nums) - 1
+
+            while left < right:
+                total = nums[i] + nums[left] + nums[right]
+
+                if abs(target - total) < abs(target - result):
+                    result = total
+
+                if total == target:
+                    return target
+                elif total < target:
+                    left += 1
                 else:
-                    r -= 1
-                    
-        return re
+                    right -= 1
+
+        return result
